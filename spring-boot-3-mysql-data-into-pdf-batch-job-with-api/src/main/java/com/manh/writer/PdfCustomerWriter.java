@@ -20,23 +20,6 @@ public class PdfCustomerWriter implements ItemWriter<Customer> {
         this.outputPath = outputPath;
     }
 
-//    @Override
-//    public void write(List<? extends Customer> customers) throws Exception {
-//        String timestamp = new SimpleDateFormat("yyyyMMdd_HHmmss").format(new Date());
-//        String fileName = outputPath + "/customer-report-" + timestamp + ".pdf";
-//
-//        PdfWriter writer = new PdfWriter(fileName);
-//        PdfDocument pdfDoc = new PdfDocument(writer);
-//        Document doc = new Document(pdfDoc);
-//
-//        doc.add(new Paragraph("Customer Report"));
-//        for (Customer c : customers) {
-//            doc.add(new Paragraph(c.toString()));
-//        }
-//
-//        doc.close();
-//    }
-
     @Override
     public void write(Chunk<? extends Customer> customers) throws Exception {
         String timestamp = new SimpleDateFormat("yyyyMMdd_HHmmss").format(new Date());

@@ -119,14 +119,6 @@ public class BatchConfig {
                 .build();
     }
 
-//    @Bean
-//    @StepScope
-//    public ItemReader<Customer> customerReader(
-//            @Value("#{jobParameters['query']}") String query,
-//            DataSource dataSource) {
-//        return new AdHocJdbcCursorItemReader(dataSource, query);
-//    }
-
 
 
     @Bean
