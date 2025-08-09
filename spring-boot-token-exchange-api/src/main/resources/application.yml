@@ -1,0 +1,16 @@
+keycloak:
+  token-uri: http://0.0.0.0:8080/realms/token-exchange-demo-realm/protocol/openid-connect/token
+  realm: token-exchange-demo-realm
+  auth-server-url: http://0.0.0.0:8080
+  source-client:
+    id: source-client
+    secret: ${SOURCE_CLIENT_SECRET}
+  target-client:
+    id: target-client
+    secret: ${TARGET_CLIENT_SECRET}
+  user:
+    username: ${KC_USERNAME}
+    password: ${KC_PASSWORD}
+
+server:
+  port: 9085

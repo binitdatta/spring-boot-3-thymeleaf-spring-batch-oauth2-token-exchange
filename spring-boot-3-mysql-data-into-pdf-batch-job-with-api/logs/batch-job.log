@@ -1,0 +1,436 @@
+2025-08-09T06:05:04.500-05:00  INFO 67046 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-08-09T06:05:04.551-05:00  INFO 67046 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-08-09T06:05:04.563-05:00  INFO 67046 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-08-09T06:05:04.576-05:00  INFO 67046 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-08-09T06:09:13.428-05:00  INFO 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [main] sqlDataIntoPdfBatchJobWithApiApplication : Starting SpringBoot3MysqlDataIntoPdfBatchJobWithApiApplication v0.0.1-SNAPSHOT using Java 21.0.6 with PID 95985 (/Users/bdatta/Documents/KEYCLOAK_UPGRADE/TokenExchange/spring-boot-3-thymeleaf-spring-batch-oauth2-token-exchange/spring-boot-3-mysql-data-into-pdf-batch-job-with-api/target/spring-boot-3-mysql-data-into-pdf-batch-job-with-api-0.0.1-SNAPSHOT.jar started by bdatta in /Users/bdatta/Documents/KEYCLOAK_UPGRADE/TokenExchange/spring-boot-3-thymeleaf-spring-batch-oauth2-token-exchange/spring-boot-3-mysql-data-into-pdf-batch-job-with-api)
+2025-08-09T06:09:13.430-05:00  INFO 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [main] sqlDataIntoPdfBatchJobWithApiApplication : No active profile set, falling back to 1 default profile: "default"
+2025-08-09T06:09:13.875-05:00  INFO 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [main] o.s.b.c.c.annotation.BatchRegistrar      : Finished Spring Batch infrastructure beans configuration in 7 ms.
+2025-08-09T06:09:14.624-05:00  INFO 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 9087 (http)
+2025-08-09T06:09:14.640-05:00  INFO 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-08-09T06:09:14.640-05:00  INFO 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.42]
+2025-08-09T06:09:14.671-05:00  INFO 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-08-09T06:09:14.671-05:00  INFO 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1188 ms
+2025-08-09T06:09:14.818-05:00  INFO 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-08-09T06:09:15.339-05:00  INFO 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5e9bbd9d
+2025-08-09T06:09:15.343-05:00  INFO 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-08-09T06:09:15.359-05:00  INFO 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [main] o.s.b.c.r.s.JobRepositoryFactoryBean     : No database type set, using meta data indicating: MYSQL
+2025-08-09T06:09:15.389-05:00  INFO 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [main] o.s.b.c.l.s.TaskExecutorJobLauncher      : No TaskExecutor has been set, defaulting to synchronous executor.
+2025-08-09T06:09:15.477-05:00  WARN 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [main] o.s.b.c.l.AbstractListenerFactoryBean    : org.springframework.batch.item.ItemWriter is an interface. The implementing class will not be queried for annotation based listener configurations. If using @StepScope on a @Bean method, be sure to return the implementing class so listener annotations can be used.
+2025-08-09T06:09:15.487-05:00  INFO 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [main] .c.a.BatchObservabilityBeanPostProcessor : No Micrometer observation registry found, defaulting to ObservationRegistry.NOOP
+2025-08-09T06:09:15.495-05:00  INFO 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [main] .c.a.BatchObservabilityBeanPostProcessor : No Micrometer observation registry found, defaulting to ObservationRegistry.NOOP
+2025-08-09T06:09:15.895-05:00  INFO 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 9087 (http) with context path '/'
+2025-08-09T06:09:15.918-05:00  INFO 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [main] sqlDataIntoPdfBatchJobWithApiApplication : Started SpringBoot3MysqlDataIntoPdfBatchJobWithApiApplication in 3.006 seconds (process running for 3.66)
+2025-08-09T06:10:52.636-05:00  INFO 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-09T06:10:52.638-05:00  INFO 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-08-09T06:10:52.644-05:00  INFO 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 5 ms
+2025-08-09T06:10:52.770-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL query
+2025-08-09T06:10:52.772-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [SELECT JOB_INSTANCE_ID, JOB_NAME
+FROM BATCH_JOB_INSTANCE
+WHERE JOB_NAME = ?
+ and JOB_KEY = ?]
+2025-08-09T06:10:52.878-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL query
+2025-08-09T06:10:52.878-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [SELECT JOB_INSTANCE_ID, JOB_NAME
+FROM BATCH_JOB_INSTANCE
+WHERE JOB_NAME = ?
+ and JOB_KEY = ?]
+2025-08-09T06:10:52.880-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL query
+2025-08-09T06:10:52.882-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [SELECT JOB_INSTANCE_ID, JOB_NAME
+FROM BATCH_JOB_INSTANCE
+WHERE JOB_NAME = ?
+ and JOB_KEY = ?]
+2025-08-09T06:10:52.920-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL update
+2025-08-09T06:10:52.920-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [INSERT INTO BATCH_JOB_INSTANCE(JOB_INSTANCE_ID, JOB_NAME, JOB_KEY, VERSION)
+	VALUES (?, ?, ?, ?)
+]
+2025-08-09T06:10:52.932-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL update
+2025-08-09T06:10:52.932-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [INSERT INTO BATCH_JOB_EXECUTION(JOB_EXECUTION_ID, JOB_INSTANCE_ID, START_TIME, END_TIME, STATUS, EXIT_CODE, EXIT_MESSAGE, VERSION, CREATE_TIME, LAST_UPDATED)
+	VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+]
+2025-08-09T06:10:52.940-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing SQL batch update [INSERT INTO BATCH_JOB_EXECUTION_PARAMS(JOB_EXECUTION_ID, PARAMETER_NAME, PARAMETER_TYPE, PARAMETER_VALUE, IDENTIFYING)
+	VALUES (?, ?, ?, ?, ?)
+] with a batch size of 100
+2025-08-09T06:10:52.941-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [INSERT INTO BATCH_JOB_EXECUTION_PARAMS(JOB_EXECUTION_ID, PARAMETER_NAME, PARAMETER_TYPE, PARAMETER_VALUE, IDENTIFYING)
+	VALUES (?, ?, ?, ?, ?)
+]
+2025-08-09T06:10:52.958-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL update
+2025-08-09T06:10:52.959-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [INSERT INTO BATCH_JOB_EXECUTION_CONTEXT (SHORT_CONTEXT, SERIALIZED_CONTEXT, JOB_EXECUTION_ID)
+	VALUES(?, ?, ?)
+]
+2025-08-09T06:10:52.963-05:00  INFO 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.b.c.l.s.TaskExecutorJobLauncher      : Job: [SimpleJob: [name=customerReportJob]] launched with the following parameters: [{'outputPath':'{value=/Users/bdatta/Documents/KEYCLOAK_UPGRADE/TokenExchange/spring-boot-3-mysql-data-into-pdf-batch-job-with-api, type=class java.lang.String, identifying=true}','query':'{value=SELECT * FROM customer, type=class java.lang.String, identifying=true}','timestamp':'{value=1754737852729, type=class java.lang.Long, identifying=true}'}]
+2025-08-09T06:10:52.983-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL query
+2025-08-09T06:10:52.983-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [SELECT VERSION
+FROM BATCH_JOB_EXECUTION
+WHERE JOB_EXECUTION_ID=?
+]
+2025-08-09T06:10:52.987-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL query
+2025-08-09T06:10:52.987-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [SELECT COUNT(*)
+FROM BATCH_JOB_EXECUTION
+WHERE JOB_EXECUTION_ID = ?
+]
+2025-08-09T06:10:52.997-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL update
+2025-08-09T06:10:53.009-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [UPDATE BATCH_JOB_EXECUTION
+SET START_TIME = ?, END_TIME = ?,  STATUS = ?, EXIT_CODE = ?, EXIT_MESSAGE = ?, VERSION = ?, CREATE_TIME = ?, LAST_UPDATED = ?
+WHERE JOB_EXECUTION_ID = ? AND VERSION = ?
+]
+2025-08-09T06:10:53.017-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL query
+2025-08-09T06:10:53.017-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [SELECT SE.STEP_EXECUTION_ID, SE.STEP_NAME, SE.START_TIME, SE.END_TIME, SE.STATUS, SE.COMMIT_COUNT, SE.READ_COUNT, SE.FILTER_COUNT, SE.WRITE_COUNT, SE.EXIT_CODE, SE.EXIT_MESSAGE, SE.READ_SKIP_COUNT, SE.WRITE_SKIP_COUNT, SE.PROCESS_SKIP_COUNT, SE.ROLLBACK_COUNT, SE.LAST_UPDATED, SE.VERSION, SE.CREATE_TIME, JE.JOB_EXECUTION_ID, JE.START_TIME, JE.END_TIME, JE.STATUS, JE.EXIT_CODE, JE.EXIT_MESSAGE, JE.CREATE_TIME, JE.LAST_UPDATED, JE.VERSION
+FROM BATCH_JOB_EXECUTION JE
+	JOIN BATCH_STEP_EXECUTION SE ON SE.JOB_EXECUTION_ID = JE.JOB_EXECUTION_ID
+WHERE JE.JOB_INSTANCE_ID = ? AND SE.STEP_NAME = ?
+]
+2025-08-09T06:10:53.025-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL query
+2025-08-09T06:10:53.025-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [SELECT COUNT(*)
+FROM BATCH_JOB_EXECUTION JE
+	JOIN BATCH_STEP_EXECUTION SE ON SE.JOB_EXECUTION_ID = JE.JOB_EXECUTION_ID
+WHERE JE.JOB_INSTANCE_ID = ? AND SE.STEP_NAME = ?
+]
+2025-08-09T06:10:53.032-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL update
+2025-08-09T06:10:53.032-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [INSERT INTO BATCH_STEP_EXECUTION(STEP_EXECUTION_ID, VERSION, STEP_NAME, JOB_EXECUTION_ID, START_TIME, END_TIME, STATUS, COMMIT_COUNT, READ_COUNT, FILTER_COUNT, WRITE_COUNT, EXIT_CODE, EXIT_MESSAGE, READ_SKIP_COUNT, WRITE_SKIP_COUNT, PROCESS_SKIP_COUNT, ROLLBACK_COUNT, LAST_UPDATED, CREATE_TIME)
+	VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+]
+2025-08-09T06:10:53.035-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL update
+2025-08-09T06:10:53.036-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [INSERT INTO BATCH_STEP_EXECUTION_CONTEXT (SHORT_CONTEXT, SERIALIZED_CONTEXT, STEP_EXECUTION_ID)
+	VALUES(?, ?, ?)
+]
+2025-08-09T06:10:53.038-05:00  INFO 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.batch.core.job.SimpleStepHandler     : Executing step: [generatePdfStep]
+2025-08-09T06:10:53.040-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL update
+2025-08-09T06:10:53.040-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [UPDATE BATCH_STEP_EXECUTION
+SET START_TIME = ?, END_TIME = ?, STATUS = ?, COMMIT_COUNT = ?, READ_COUNT = ?, FILTER_COUNT = ?, WRITE_COUNT = ?, EXIT_CODE = ?, EXIT_MESSAGE = ?, VERSION = ?, READ_SKIP_COUNT = ?, PROCESS_SKIP_COUNT = ?, WRITE_SKIP_COUNT = ?, ROLLBACK_COUNT = ?, LAST_UPDATED = ?
+WHERE STEP_EXECUTION_ID = ? AND VERSION = ?
+]
+2025-08-09T06:10:53.045-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL query
+2025-08-09T06:10:53.045-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [SELECT VERSION
+FROM BATCH_JOB_EXECUTION
+WHERE JOB_EXECUTION_ID=?
+]
+2025-08-09T06:10:53.094-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL update
+2025-08-09T06:10:53.095-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [UPDATE BATCH_STEP_EXECUTION_CONTEXT
+SET SHORT_CONTEXT = ?, SERIALIZED_CONTEXT = ?
+WHERE STEP_EXECUTION_ID = ?
+]
+2025-08-09T06:10:53.424-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL update
+2025-08-09T06:10:53.424-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [UPDATE BATCH_STEP_EXECUTION_CONTEXT
+SET SHORT_CONTEXT = ?, SERIALIZED_CONTEXT = ?
+WHERE STEP_EXECUTION_ID = ?
+]
+2025-08-09T06:10:53.426-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL update
+2025-08-09T06:10:53.426-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [UPDATE BATCH_STEP_EXECUTION
+SET START_TIME = ?, END_TIME = ?, STATUS = ?, COMMIT_COUNT = ?, READ_COUNT = ?, FILTER_COUNT = ?, WRITE_COUNT = ?, EXIT_CODE = ?, EXIT_MESSAGE = ?, VERSION = ?, READ_SKIP_COUNT = ?, PROCESS_SKIP_COUNT = ?, WRITE_SKIP_COUNT = ?, ROLLBACK_COUNT = ?, LAST_UPDATED = ?
+WHERE STEP_EXECUTION_ID = ? AND VERSION = ?
+]
+2025-08-09T06:10:53.427-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL query
+2025-08-09T06:10:53.428-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [SELECT VERSION
+FROM BATCH_JOB_EXECUTION
+WHERE JOB_EXECUTION_ID=?
+]
+2025-08-09T06:10:53.430-05:00  INFO 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.batch.core.step.AbstractStep         : Step: [generatePdfStep] executed in 391ms
+2025-08-09T06:10:53.431-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL update
+2025-08-09T06:10:53.432-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [UPDATE BATCH_STEP_EXECUTION_CONTEXT
+SET SHORT_CONTEXT = ?, SERIALIZED_CONTEXT = ?
+WHERE STEP_EXECUTION_ID = ?
+]
+2025-08-09T06:10:53.435-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL update
+2025-08-09T06:10:53.435-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [UPDATE BATCH_STEP_EXECUTION
+SET START_TIME = ?, END_TIME = ?, STATUS = ?, COMMIT_COUNT = ?, READ_COUNT = ?, FILTER_COUNT = ?, WRITE_COUNT = ?, EXIT_CODE = ?, EXIT_MESSAGE = ?, VERSION = ?, READ_SKIP_COUNT = ?, PROCESS_SKIP_COUNT = ?, WRITE_SKIP_COUNT = ?, ROLLBACK_COUNT = ?, LAST_UPDATED = ?
+WHERE STEP_EXECUTION_ID = ? AND VERSION = ?
+]
+2025-08-09T06:10:53.436-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL query
+2025-08-09T06:10:53.436-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [SELECT VERSION
+FROM BATCH_JOB_EXECUTION
+WHERE JOB_EXECUTION_ID=?
+]
+2025-08-09T06:10:53.441-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL update
+2025-08-09T06:10:53.441-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [UPDATE BATCH_JOB_EXECUTION_CONTEXT
+SET SHORT_CONTEXT = ?, SERIALIZED_CONTEXT = ?
+WHERE JOB_EXECUTION_ID = ?
+]
+2025-08-09T06:10:53.448-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL query
+2025-08-09T06:10:53.448-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [SELECT VERSION
+FROM BATCH_JOB_EXECUTION
+WHERE JOB_EXECUTION_ID=?
+]
+2025-08-09T06:10:53.450-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL query
+2025-08-09T06:10:53.451-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [SELECT COUNT(*)
+FROM BATCH_JOB_EXECUTION
+WHERE JOB_EXECUTION_ID = ?
+]
+2025-08-09T06:10:53.452-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL update
+2025-08-09T06:10:53.453-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [UPDATE BATCH_JOB_EXECUTION
+SET START_TIME = ?, END_TIME = ?,  STATUS = ?, EXIT_CODE = ?, EXIT_MESSAGE = ?, VERSION = ?, CREATE_TIME = ?, LAST_UPDATED = ?
+WHERE JOB_EXECUTION_ID = ? AND VERSION = ?
+]
+2025-08-09T06:10:53.456-05:00  INFO 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-1] o.s.b.c.l.s.TaskExecutorJobLauncher      : Job: [SimpleJob: [name=customerReportJob]] completed with the following parameters: [{'outputPath':'{value=/Users/bdatta/Documents/KEYCLOAK_UPGRADE/TokenExchange/spring-boot-3-mysql-data-into-pdf-batch-job-with-api, type=class java.lang.String, identifying=true}','query':'{value=SELECT * FROM customer, type=class java.lang.String, identifying=true}','timestamp':'{value=1754737852729, type=class java.lang.Long, identifying=true}'}] and the following status: [COMPLETED] in 467ms
+2025-08-09T06:31:14.858-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL query
+2025-08-09T06:31:14.859-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [SELECT JOB_INSTANCE_ID, JOB_NAME
+FROM BATCH_JOB_INSTANCE
+WHERE JOB_NAME = ?
+ and JOB_KEY = ?]
+2025-08-09T06:31:14.866-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL query
+2025-08-09T06:31:14.866-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [SELECT JOB_INSTANCE_ID, JOB_NAME
+FROM BATCH_JOB_INSTANCE
+WHERE JOB_NAME = ?
+ and JOB_KEY = ?]
+2025-08-09T06:31:15.010-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL query
+2025-08-09T06:31:15.010-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [SELECT JOB_INSTANCE_ID, JOB_NAME
+FROM BATCH_JOB_INSTANCE
+WHERE JOB_NAME = ?
+ and JOB_KEY = ?]
+2025-08-09T06:31:15.018-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL update
+2025-08-09T06:31:15.056-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [INSERT INTO BATCH_JOB_INSTANCE(JOB_INSTANCE_ID, JOB_NAME, JOB_KEY, VERSION)
+	VALUES (?, ?, ?, ?)
+]
+2025-08-09T06:31:15.065-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL update
+2025-08-09T06:31:15.066-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [INSERT INTO BATCH_JOB_EXECUTION(JOB_EXECUTION_ID, JOB_INSTANCE_ID, START_TIME, END_TIME, STATUS, EXIT_CODE, EXIT_MESSAGE, VERSION, CREATE_TIME, LAST_UPDATED)
+	VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+]
+2025-08-09T06:31:15.068-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing SQL batch update [INSERT INTO BATCH_JOB_EXECUTION_PARAMS(JOB_EXECUTION_ID, PARAMETER_NAME, PARAMETER_TYPE, PARAMETER_VALUE, IDENTIFYING)
+	VALUES (?, ?, ?, ?, ?)
+] with a batch size of 100
+2025-08-09T06:31:15.069-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [INSERT INTO BATCH_JOB_EXECUTION_PARAMS(JOB_EXECUTION_ID, PARAMETER_NAME, PARAMETER_TYPE, PARAMETER_VALUE, IDENTIFYING)
+	VALUES (?, ?, ?, ?, ?)
+]
+2025-08-09T06:31:15.072-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL update
+2025-08-09T06:31:15.104-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [INSERT INTO BATCH_JOB_EXECUTION_CONTEXT (SHORT_CONTEXT, SERIALIZED_CONTEXT, JOB_EXECUTION_ID)
+	VALUES(?, ?, ?)
+]
+2025-08-09T06:31:15.109-05:00  INFO 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.b.c.l.s.TaskExecutorJobLauncher      : Job: [SimpleJob: [name=customerReportJob]] launched with the following parameters: [{'outputPath':'{value=/Users/bdatta/Documents/KEYCLOAK_UPGRADE/TokenExchange/spring-boot-3-mysql-data-into-pdf-batch-job-with-api, type=class java.lang.String, identifying=true}','query':'{value=SELECT * FROM customer, type=class java.lang.String, identifying=true}','timestamp':'{value=1754739074851, type=class java.lang.Long, identifying=true}'}]
+2025-08-09T06:31:15.110-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL query
+2025-08-09T06:31:15.111-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [SELECT VERSION
+FROM BATCH_JOB_EXECUTION
+WHERE JOB_EXECUTION_ID=?
+]
+2025-08-09T06:31:15.112-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL query
+2025-08-09T06:31:15.112-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [SELECT COUNT(*)
+FROM BATCH_JOB_EXECUTION
+WHERE JOB_EXECUTION_ID = ?
+]
+2025-08-09T06:31:15.114-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL update
+2025-08-09T06:31:15.114-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [UPDATE BATCH_JOB_EXECUTION
+SET START_TIME = ?, END_TIME = ?,  STATUS = ?, EXIT_CODE = ?, EXIT_MESSAGE = ?, VERSION = ?, CREATE_TIME = ?, LAST_UPDATED = ?
+WHERE JOB_EXECUTION_ID = ? AND VERSION = ?
+]
+2025-08-09T06:31:15.120-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL query
+2025-08-09T06:31:15.120-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [SELECT SE.STEP_EXECUTION_ID, SE.STEP_NAME, SE.START_TIME, SE.END_TIME, SE.STATUS, SE.COMMIT_COUNT, SE.READ_COUNT, SE.FILTER_COUNT, SE.WRITE_COUNT, SE.EXIT_CODE, SE.EXIT_MESSAGE, SE.READ_SKIP_COUNT, SE.WRITE_SKIP_COUNT, SE.PROCESS_SKIP_COUNT, SE.ROLLBACK_COUNT, SE.LAST_UPDATED, SE.VERSION, SE.CREATE_TIME, JE.JOB_EXECUTION_ID, JE.START_TIME, JE.END_TIME, JE.STATUS, JE.EXIT_CODE, JE.EXIT_MESSAGE, JE.CREATE_TIME, JE.LAST_UPDATED, JE.VERSION
+FROM BATCH_JOB_EXECUTION JE
+	JOIN BATCH_STEP_EXECUTION SE ON SE.JOB_EXECUTION_ID = JE.JOB_EXECUTION_ID
+WHERE JE.JOB_INSTANCE_ID = ? AND SE.STEP_NAME = ?
+]
+2025-08-09T06:31:15.158-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL query
+2025-08-09T06:31:15.158-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [SELECT COUNT(*)
+FROM BATCH_JOB_EXECUTION JE
+	JOIN BATCH_STEP_EXECUTION SE ON SE.JOB_EXECUTION_ID = JE.JOB_EXECUTION_ID
+WHERE JE.JOB_INSTANCE_ID = ? AND SE.STEP_NAME = ?
+]
+2025-08-09T06:31:15.170-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL update
+2025-08-09T06:31:15.170-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [INSERT INTO BATCH_STEP_EXECUTION(STEP_EXECUTION_ID, VERSION, STEP_NAME, JOB_EXECUTION_ID, START_TIME, END_TIME, STATUS, COMMIT_COUNT, READ_COUNT, FILTER_COUNT, WRITE_COUNT, EXIT_CODE, EXIT_MESSAGE, READ_SKIP_COUNT, WRITE_SKIP_COUNT, PROCESS_SKIP_COUNT, ROLLBACK_COUNT, LAST_UPDATED, CREATE_TIME)
+	VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+]
+2025-08-09T06:31:15.172-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL update
+2025-08-09T06:31:15.204-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [INSERT INTO BATCH_STEP_EXECUTION_CONTEXT (SHORT_CONTEXT, SERIALIZED_CONTEXT, STEP_EXECUTION_ID)
+	VALUES(?, ?, ?)
+]
+2025-08-09T06:31:15.207-05:00  INFO 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.batch.core.job.SimpleStepHandler     : Executing step: [generatePdfStep]
+2025-08-09T06:31:15.208-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL update
+2025-08-09T06:31:15.209-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [UPDATE BATCH_STEP_EXECUTION
+SET START_TIME = ?, END_TIME = ?, STATUS = ?, COMMIT_COUNT = ?, READ_COUNT = ?, FILTER_COUNT = ?, WRITE_COUNT = ?, EXIT_CODE = ?, EXIT_MESSAGE = ?, VERSION = ?, READ_SKIP_COUNT = ?, PROCESS_SKIP_COUNT = ?, WRITE_SKIP_COUNT = ?, ROLLBACK_COUNT = ?, LAST_UPDATED = ?
+WHERE STEP_EXECUTION_ID = ? AND VERSION = ?
+]
+2025-08-09T06:31:15.211-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL query
+2025-08-09T06:31:15.212-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [SELECT VERSION
+FROM BATCH_JOB_EXECUTION
+WHERE JOB_EXECUTION_ID=?
+]
+2025-08-09T06:31:15.221-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL update
+2025-08-09T06:31:15.221-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [UPDATE BATCH_STEP_EXECUTION_CONTEXT
+SET SHORT_CONTEXT = ?, SERIALIZED_CONTEXT = ?
+WHERE STEP_EXECUTION_ID = ?
+]
+2025-08-09T06:31:15.233-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL update
+2025-08-09T06:31:15.233-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [UPDATE BATCH_STEP_EXECUTION_CONTEXT
+SET SHORT_CONTEXT = ?, SERIALIZED_CONTEXT = ?
+WHERE STEP_EXECUTION_ID = ?
+]
+2025-08-09T06:31:15.256-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL update
+2025-08-09T06:31:15.256-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [UPDATE BATCH_STEP_EXECUTION
+SET START_TIME = ?, END_TIME = ?, STATUS = ?, COMMIT_COUNT = ?, READ_COUNT = ?, FILTER_COUNT = ?, WRITE_COUNT = ?, EXIT_CODE = ?, EXIT_MESSAGE = ?, VERSION = ?, READ_SKIP_COUNT = ?, PROCESS_SKIP_COUNT = ?, WRITE_SKIP_COUNT = ?, ROLLBACK_COUNT = ?, LAST_UPDATED = ?
+WHERE STEP_EXECUTION_ID = ? AND VERSION = ?
+]
+2025-08-09T06:31:15.261-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL query
+2025-08-09T06:31:15.261-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [SELECT VERSION
+FROM BATCH_JOB_EXECUTION
+WHERE JOB_EXECUTION_ID=?
+]
+2025-08-09T06:31:15.265-05:00  INFO 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.batch.core.step.AbstractStep         : Step: [generatePdfStep] executed in 57ms
+2025-08-09T06:31:15.267-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL update
+2025-08-09T06:31:15.267-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [UPDATE BATCH_STEP_EXECUTION_CONTEXT
+SET SHORT_CONTEXT = ?, SERIALIZED_CONTEXT = ?
+WHERE STEP_EXECUTION_ID = ?
+]
+2025-08-09T06:31:15.270-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL update
+2025-08-09T06:31:15.271-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [UPDATE BATCH_STEP_EXECUTION
+SET START_TIME = ?, END_TIME = ?, STATUS = ?, COMMIT_COUNT = ?, READ_COUNT = ?, FILTER_COUNT = ?, WRITE_COUNT = ?, EXIT_CODE = ?, EXIT_MESSAGE = ?, VERSION = ?, READ_SKIP_COUNT = ?, PROCESS_SKIP_COUNT = ?, WRITE_SKIP_COUNT = ?, ROLLBACK_COUNT = ?, LAST_UPDATED = ?
+WHERE STEP_EXECUTION_ID = ? AND VERSION = ?
+]
+2025-08-09T06:31:15.273-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL query
+2025-08-09T06:31:17.010-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [SELECT VERSION
+FROM BATCH_JOB_EXECUTION
+WHERE JOB_EXECUTION_ID=?
+]
+2025-08-09T06:31:17.015-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL update
+2025-08-09T06:31:17.016-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [UPDATE BATCH_JOB_EXECUTION_CONTEXT
+SET SHORT_CONTEXT = ?, SERIALIZED_CONTEXT = ?
+WHERE JOB_EXECUTION_ID = ?
+]
+2025-08-09T06:31:17.020-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL query
+2025-08-09T06:31:17.020-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [SELECT VERSION
+FROM BATCH_JOB_EXECUTION
+WHERE JOB_EXECUTION_ID=?
+]
+2025-08-09T06:31:17.021-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL query
+2025-08-09T06:31:17.021-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [SELECT COUNT(*)
+FROM BATCH_JOB_EXECUTION
+WHERE JOB_EXECUTION_ID = ?
+]
+2025-08-09T06:31:17.056-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL update
+2025-08-09T06:31:17.056-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [UPDATE BATCH_JOB_EXECUTION
+SET START_TIME = ?, END_TIME = ?,  STATUS = ?, EXIT_CODE = ?, EXIT_MESSAGE = ?, VERSION = ?, CREATE_TIME = ?, LAST_UPDATED = ?
+WHERE JOB_EXECUTION_ID = ? AND VERSION = ?
+]
+2025-08-09T06:31:17.062-05:00  INFO 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-3] o.s.b.c.l.s.TaskExecutorJobLauncher      : Job: [SimpleJob: [name=customerReportJob]] completed with the following parameters: [{'outputPath':'{value=/Users/bdatta/Documents/KEYCLOAK_UPGRADE/TokenExchange/spring-boot-3-mysql-data-into-pdf-batch-job-with-api, type=class java.lang.String, identifying=true}','query':'{value=SELECT * FROM customer, type=class java.lang.String, identifying=true}','timestamp':'{value=1754739074851, type=class java.lang.Long, identifying=true}'}] and the following status: [COMPLETED] in 1s910ms
+2025-08-09T06:33:32.703-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL query
+2025-08-09T06:33:32.704-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [SELECT JOB_INSTANCE_ID, JOB_NAME
+FROM BATCH_JOB_INSTANCE
+WHERE JOB_NAME = ?
+ and JOB_KEY = ?]
+2025-08-09T06:33:32.708-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL query
+2025-08-09T06:33:32.708-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [SELECT JOB_INSTANCE_ID, JOB_NAME
+FROM BATCH_JOB_INSTANCE
+WHERE JOB_NAME = ?
+ and JOB_KEY = ?]
+2025-08-09T06:33:32.710-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL query
+2025-08-09T06:33:32.710-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [SELECT JOB_INSTANCE_ID, JOB_NAME
+FROM BATCH_JOB_INSTANCE
+WHERE JOB_NAME = ?
+ and JOB_KEY = ?]
+2025-08-09T06:33:32.715-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL update
+2025-08-09T06:33:32.716-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [INSERT INTO BATCH_JOB_INSTANCE(JOB_INSTANCE_ID, JOB_NAME, JOB_KEY, VERSION)
+	VALUES (?, ?, ?, ?)
+]
+2025-08-09T06:33:32.720-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL update
+2025-08-09T06:33:32.720-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [INSERT INTO BATCH_JOB_EXECUTION(JOB_EXECUTION_ID, JOB_INSTANCE_ID, START_TIME, END_TIME, STATUS, EXIT_CODE, EXIT_MESSAGE, VERSION, CREATE_TIME, LAST_UPDATED)
+	VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+]
+2025-08-09T06:33:32.721-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing SQL batch update [INSERT INTO BATCH_JOB_EXECUTION_PARAMS(JOB_EXECUTION_ID, PARAMETER_NAME, PARAMETER_TYPE, PARAMETER_VALUE, IDENTIFYING)
+	VALUES (?, ?, ?, ?, ?)
+] with a batch size of 100
+2025-08-09T06:33:32.722-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [INSERT INTO BATCH_JOB_EXECUTION_PARAMS(JOB_EXECUTION_ID, PARAMETER_NAME, PARAMETER_TYPE, PARAMETER_VALUE, IDENTIFYING)
+	VALUES (?, ?, ?, ?, ?)
+]
+2025-08-09T06:33:32.724-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL update
+2025-08-09T06:33:32.724-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [INSERT INTO BATCH_JOB_EXECUTION_CONTEXT (SHORT_CONTEXT, SERIALIZED_CONTEXT, JOB_EXECUTION_ID)
+	VALUES(?, ?, ?)
+]
+2025-08-09T06:33:32.726-05:00  INFO 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.b.c.l.s.TaskExecutorJobLauncher      : Job: [SimpleJob: [name=customerReportJob]] launched with the following parameters: [{'outputPath':'{value=/Users/bdatta/Documents/KEYCLOAK_UPGRADE/TokenExchange/spring-boot-3-mysql-data-into-pdf-batch-job-with-api, type=class java.lang.String, identifying=true}','query':'{value=SELECT * FROM customer, type=class java.lang.String, identifying=true}','timestamp':'{value=1754739212701, type=class java.lang.Long, identifying=true}'}]
+2025-08-09T06:33:32.727-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL query
+2025-08-09T06:33:32.727-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [SELECT VERSION
+FROM BATCH_JOB_EXECUTION
+WHERE JOB_EXECUTION_ID=?
+]
+2025-08-09T06:33:32.728-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL query
+2025-08-09T06:33:32.728-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [SELECT COUNT(*)
+FROM BATCH_JOB_EXECUTION
+WHERE JOB_EXECUTION_ID = ?
+]
+2025-08-09T06:33:32.729-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL update
+2025-08-09T06:33:32.729-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [UPDATE BATCH_JOB_EXECUTION
+SET START_TIME = ?, END_TIME = ?,  STATUS = ?, EXIT_CODE = ?, EXIT_MESSAGE = ?, VERSION = ?, CREATE_TIME = ?, LAST_UPDATED = ?
+WHERE JOB_EXECUTION_ID = ? AND VERSION = ?
+]
+2025-08-09T06:33:32.732-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL query
+2025-08-09T06:33:32.732-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [SELECT SE.STEP_EXECUTION_ID, SE.STEP_NAME, SE.START_TIME, SE.END_TIME, SE.STATUS, SE.COMMIT_COUNT, SE.READ_COUNT, SE.FILTER_COUNT, SE.WRITE_COUNT, SE.EXIT_CODE, SE.EXIT_MESSAGE, SE.READ_SKIP_COUNT, SE.WRITE_SKIP_COUNT, SE.PROCESS_SKIP_COUNT, SE.ROLLBACK_COUNT, SE.LAST_UPDATED, SE.VERSION, SE.CREATE_TIME, JE.JOB_EXECUTION_ID, JE.START_TIME, JE.END_TIME, JE.STATUS, JE.EXIT_CODE, JE.EXIT_MESSAGE, JE.CREATE_TIME, JE.LAST_UPDATED, JE.VERSION
+FROM BATCH_JOB_EXECUTION JE
+	JOIN BATCH_STEP_EXECUTION SE ON SE.JOB_EXECUTION_ID = JE.JOB_EXECUTION_ID
+WHERE JE.JOB_INSTANCE_ID = ? AND SE.STEP_NAME = ?
+]
+2025-08-09T06:33:32.734-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL query
+2025-08-09T06:33:32.734-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [SELECT COUNT(*)
+FROM BATCH_JOB_EXECUTION JE
+	JOIN BATCH_STEP_EXECUTION SE ON SE.JOB_EXECUTION_ID = JE.JOB_EXECUTION_ID
+WHERE JE.JOB_INSTANCE_ID = ? AND SE.STEP_NAME = ?
+]
+2025-08-09T06:33:32.738-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL update
+2025-08-09T06:33:32.739-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [INSERT INTO BATCH_STEP_EXECUTION(STEP_EXECUTION_ID, VERSION, STEP_NAME, JOB_EXECUTION_ID, START_TIME, END_TIME, STATUS, COMMIT_COUNT, READ_COUNT, FILTER_COUNT, WRITE_COUNT, EXIT_CODE, EXIT_MESSAGE, READ_SKIP_COUNT, WRITE_SKIP_COUNT, PROCESS_SKIP_COUNT, ROLLBACK_COUNT, LAST_UPDATED, CREATE_TIME)
+	VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+]
+2025-08-09T06:33:32.741-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL update
+2025-08-09T06:33:32.741-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [INSERT INTO BATCH_STEP_EXECUTION_CONTEXT (SHORT_CONTEXT, SERIALIZED_CONTEXT, STEP_EXECUTION_ID)
+	VALUES(?, ?, ?)
+]
+2025-08-09T06:33:32.743-05:00  INFO 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.batch.core.job.SimpleStepHandler     : Executing step: [generatePdfStep]
+2025-08-09T06:33:32.744-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL update
+2025-08-09T06:33:32.744-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [UPDATE BATCH_STEP_EXECUTION
+SET START_TIME = ?, END_TIME = ?, STATUS = ?, COMMIT_COUNT = ?, READ_COUNT = ?, FILTER_COUNT = ?, WRITE_COUNT = ?, EXIT_CODE = ?, EXIT_MESSAGE = ?, VERSION = ?, READ_SKIP_COUNT = ?, PROCESS_SKIP_COUNT = ?, WRITE_SKIP_COUNT = ?, ROLLBACK_COUNT = ?, LAST_UPDATED = ?
+WHERE STEP_EXECUTION_ID = ? AND VERSION = ?
+]
+2025-08-09T06:33:32.746-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL query
+2025-08-09T06:33:32.746-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [SELECT VERSION
+FROM BATCH_JOB_EXECUTION
+WHERE JOB_EXECUTION_ID=?
+]
+2025-08-09T06:33:32.749-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL update
+2025-08-09T06:33:32.749-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [UPDATE BATCH_STEP_EXECUTION_CONTEXT
+SET SHORT_CONTEXT = ?, SERIALIZED_CONTEXT = ?
+WHERE STEP_EXECUTION_ID = ?
+]
+2025-08-09T06:33:32.762-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL update
+2025-08-09T06:33:32.762-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [UPDATE BATCH_STEP_EXECUTION_CONTEXT
+SET SHORT_CONTEXT = ?, SERIALIZED_CONTEXT = ?
+WHERE STEP_EXECUTION_ID = ?
+]
+2025-08-09T06:33:32.766-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL update
+2025-08-09T06:33:32.766-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [UPDATE BATCH_STEP_EXECUTION
+SET START_TIME = ?, END_TIME = ?, STATUS = ?, COMMIT_COUNT = ?, READ_COUNT = ?, FILTER_COUNT = ?, WRITE_COUNT = ?, EXIT_CODE = ?, EXIT_MESSAGE = ?, VERSION = ?, READ_SKIP_COUNT = ?, PROCESS_SKIP_COUNT = ?, WRITE_SKIP_COUNT = ?, ROLLBACK_COUNT = ?, LAST_UPDATED = ?
+WHERE STEP_EXECUTION_ID = ? AND VERSION = ?
+]
+2025-08-09T06:33:32.768-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL query
+2025-08-09T06:33:32.769-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [SELECT VERSION
+FROM BATCH_JOB_EXECUTION
+WHERE JOB_EXECUTION_ID=?
+]
+2025-08-09T06:33:32.772-05:00  INFO 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.batch.core.step.AbstractStep         : Step: [generatePdfStep] executed in 27ms
+2025-08-09T06:33:32.773-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL update
+2025-08-09T06:33:32.773-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [UPDATE BATCH_STEP_EXECUTION_CONTEXT
+SET SHORT_CONTEXT = ?, SERIALIZED_CONTEXT = ?
+WHERE STEP_EXECUTION_ID = ?
+]
+2025-08-09T06:33:32.776-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL update
+2025-08-09T06:33:32.776-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [UPDATE BATCH_STEP_EXECUTION
+SET START_TIME = ?, END_TIME = ?, STATUS = ?, COMMIT_COUNT = ?, READ_COUNT = ?, FILTER_COUNT = ?, WRITE_COUNT = ?, EXIT_CODE = ?, EXIT_MESSAGE = ?, VERSION = ?, READ_SKIP_COUNT = ?, PROCESS_SKIP_COUNT = ?, WRITE_SKIP_COUNT = ?, ROLLBACK_COUNT = ?, LAST_UPDATED = ?
+WHERE STEP_EXECUTION_ID = ? AND VERSION = ?
+]
+2025-08-09T06:33:32.779-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL query
+2025-08-09T06:33:32.779-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [SELECT VERSION
+FROM BATCH_JOB_EXECUTION
+WHERE JOB_EXECUTION_ID=?
+]
+2025-08-09T06:33:32.783-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL update
+2025-08-09T06:33:32.783-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [UPDATE BATCH_JOB_EXECUTION_CONTEXT
+SET SHORT_CONTEXT = ?, SERIALIZED_CONTEXT = ?
+WHERE JOB_EXECUTION_ID = ?
+]
+2025-08-09T06:33:32.786-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL query
+2025-08-09T06:33:32.786-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [SELECT VERSION
+FROM BATCH_JOB_EXECUTION
+WHERE JOB_EXECUTION_ID=?
+]
+2025-08-09T06:33:32.787-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL query
+2025-08-09T06:33:32.787-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [SELECT COUNT(*)
+FROM BATCH_JOB_EXECUTION
+WHERE JOB_EXECUTION_ID = ?
+]
+2025-08-09T06:33:32.788-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL update
+2025-08-09T06:33:32.788-05:00 DEBUG 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.jdbc.core.JdbcTemplate               : Executing prepared SQL statement [UPDATE BATCH_JOB_EXECUTION
+SET START_TIME = ?, END_TIME = ?,  STATUS = ?, EXIT_CODE = ?, EXIT_MESSAGE = ?, VERSION = ?, CREATE_TIME = ?, LAST_UPDATED = ?
+WHERE JOB_EXECUTION_ID = ? AND VERSION = ?
+]
+2025-08-09T06:33:32.790-05:00  INFO 95985 --- [spring-boot-3-mysql-data-into-pdf-batch-job-with-api] [http-nio-9087-exec-5] o.s.b.c.l.s.TaskExecutorJobLauncher      : Job: [SimpleJob: [name=customerReportJob]] completed with the following parameters: [{'outputPath':'{value=/Users/bdatta/Documents/KEYCLOAK_UPGRADE/TokenExchange/spring-boot-3-mysql-data-into-pdf-batch-job-with-api, type=class java.lang.String, identifying=true}','query':'{value=SELECT * FROM customer, type=class java.lang.String, identifying=true}','timestamp':'{value=1754739212701, type=class java.lang.Long, identifying=true}'}] and the following status: [COMPLETED] in 59ms

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Token Exchanged</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light p-5">
+
+<div class="container">
+    <!-- Token Exchange Successful Card -->
+    <div class="card shadow-lg mb-4">
+        <div class="card-header bg-success text-white">
+            ✅ Token Exchange Successful
+        </div>
+        <div class="card-body">
+            <h5 class="card-title">🔍 Token Details</h5>
+            <ul class="list-group list-group-flush mt-3">
+                <li class="list-group-item">
+                    <strong>👤 Username:</strong>
+                    <span th:text="${info.username}">[username]</span>
+                </li>
+                <li class="list-group-item">
+                    <strong>🆔 Subject:</strong>
+                    <span th:text="${info.subject}">[sub]</span>
+                </li>
+                <li class="list-group-item">
+                    <strong>📅 Issued At:</strong>
+                    <span th:text="${info.issuedAt}">[iat]</span>
+                </li>
+                <li class="list-group-item">
+                    <strong>⏳ Expires At:</strong>
+                    <span th:text="${info.expiresAt}">[exp]</span>
+                </li>
+                <li class="list-group-item">
+                    <strong>🎯 Audience:</strong>
+                    <span th:each="aud : ${info.audience}" th:text="${aud}" class="badge bg-secondary me-1">aud</span>
+                </li>
+                <li class="list-group-item">
+                    <strong>🛡️ Roles:</strong>
+                    <span th:each="role : ${info.roles}" th:text="${role}" class="badge bg-dark me-1">role</span>
+                </li>
+            </ul>
+
+            <!-- ✅ Batch Job Result Section -->
+            <div class="alert alert-info mt-4" role="alert" th:if="${batchResult}">
+                <h5 class="alert-heading">📦 Batch Job Status</h5>
+                <p class="mb-0" th:text="${batchResult}">Batch job response will appear here.</p>
+            </div>
+
+            <div class="mt-4">
+                <a href="/" class="btn btn-outline-primary">⬅️ Back to Login</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- OAuth2 Token Exchange Grant Type Card -->
+    <div class="card shadow-lg mb-4">
+        <div class="card-header bg-primary text-white">
+            🔄 OAuth2 Token Exchange Grant Type
+        </div>
+        <div class="card-body">
+            <h5 class="card-title">What is the Token Exchange Grant?</h5>
+            <p>
+                The OAuth2 Token Exchange Grant is a standardized mechanism that allows for the exchange of one token for another. This is especially useful in scenarios where a service needs to use a token on behalf of a user or service without exposing credentials.
+            </p>
+            <h5 class="card-title">Use Cases Supported</h5>
+            <ul class="list-group">
+                <li class="list-group-item">
+                    <strong>🔑 Security Tokens</strong> - Allowing secure access to APIs by exchanging tokens between services with minimal risk.
+                </li>
+                <li class="list-group-item">
+                    <strong>🛠️ Delegated Access</strong> - Enabling one service to access another's resources on behalf of a user, such as token exchange from client to backend.
+                </li>
+                <li class="list-group-item">
+                    <strong>🌐 Federated Identity</strong> - Facilitating access in federated systems where tokens need to be exchanged between different identity providers.
+                </li>
+                <li class="list-group-item">
+                    <strong>📊 Data Aggregation</strong> - Collecting data from different services, exchanging tokens for accessing multiple data sources in a seamless manner.
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Token Exchange Use Case Example Card -->
+    <div class="card shadow-lg mb-4">
+        <div class="card-header bg-info text-white">
+            💼 Token Exchange Use Case Example
+        </div>
+        <div class="card-body">
+            <h5 class="card-title">Example: Secure Batch Job Execution</h5>
+            <p>
+                In this example, a user exchanges their authentication token to request a new token for a specific audience (e.g., for accessing a batch job API). The token exchange allows secure and controlled access to sensitive operations like processing customer data, generating reports, or triggering backend processes without exposing sensitive user credentials.
+            </p>
+            <h6>Steps:</h6>
+            <ol>
+                <li>Authenticate the user and get an access token.</li>
+                <li>Exchange the token for a service-specific token that grants access to the target API.</li>
+                <li>Use the exchanged token to access the API and perform batch job operations.</li>
+            </ol>
+            <p class="text-muted">
+                This approach ensures that sensitive data is only accessed by the correct service and avoids the need to store user credentials directly within backend systems.
+            </p>
+        </div>
+    </div>
+
+</div>
+
+<!-- Bootstrap 5 JS Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

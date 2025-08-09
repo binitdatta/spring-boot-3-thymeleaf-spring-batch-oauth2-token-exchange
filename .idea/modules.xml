@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/spring-boot-3-mysql-data-into-pdf-batch-job-with-api/spring-boot-3-mysql-data-into-pdf-batch-job-with-api.iml" filepath="$PROJECT_DIR$/spring-boot-3-mysql-data-into-pdf-batch-job-with-api/spring-boot-3-mysql-data-into-pdf-batch-job-with-api.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/spring-boot-3-thymeleaf-spring-batch-oauth2-token-exchange.iml" filepath="$PROJECT_DIR$/.idea/spring-boot-3-thymeleaf-spring-batch-oauth2-token-exchange.iml" />
+      <module fileurl="file://$PROJECT_DIR$/spring-boot-token-exchange-api/spring-boot-token-exchange-api.iml" filepath="$PROJECT_DIR$/spring-boot-token-exchange-api/spring-boot-token-exchange-api.iml" />
+    </modules>
+  </component>
+</project>
