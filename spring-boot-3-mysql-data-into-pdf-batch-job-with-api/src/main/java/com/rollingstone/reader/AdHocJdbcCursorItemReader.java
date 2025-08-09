@@ -1,6 +1,6 @@
-package com.manh.reader;
+package com.rollingstone.reader;
 
-import com.manh.model.Customer;
+import com.rollingstone.model.Customer;
 import org.springframework.batch.item.database.JdbcCursorItemReader;
 import org.springframework.jdbc.core.BeanPropertyRowMapper;
 

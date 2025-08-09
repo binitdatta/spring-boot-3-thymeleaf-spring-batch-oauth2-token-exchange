@@ -1,4 +1,4 @@
-package com.manh.model;
+package com.rollingstone.model;
 
 public class Customer {
     private Long id;

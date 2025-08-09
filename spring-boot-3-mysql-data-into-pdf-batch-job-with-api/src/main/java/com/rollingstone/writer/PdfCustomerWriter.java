@@ -1,16 +1,15 @@
-package com.manh.writer;
+package com.rollingstone.writer;
 
 import com.itextpdf.kernel.pdf.PdfDocument;
 import com.itextpdf.kernel.pdf.PdfWriter;
 import com.itextpdf.layout.Document;
 import com.itextpdf.layout.element.Paragraph;
-import com.manh.model.Customer;
+import com.rollingstone.model.Customer;
 import org.springframework.batch.item.Chunk;
 import org.springframework.batch.item.ItemWriter;
 
 import java.text.SimpleDateFormat;
 import java.util.Date;
-import java.util.List;
 
 public class PdfCustomerWriter implements ItemWriter<Customer> {
 
